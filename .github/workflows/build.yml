@@ -26,11 +26,16 @@ jobs:
           mkdir -p /tmp/res
           cp build.log /tmp/res/ 2>/dev/null || true
           cp out/WDX_AutoEquip.dll /tmp/res/ 2>/dev/null || true
+          mkdir -p /tmp/res/refs
+          find ~/.nuget/packages -path '*/ref/net472/*.dll' -exec cp {} /tmp/res/refs/ \; 2>/dev/null || true
+          find ~/.nuget/packages/lib.harmony -path '*/lib/net48/0Harmony.dll' -exec cp {} /tmp/res/refs/ \; 2>/dev/null || true
+          cp -r ~/.nuget/packages/microsoft.netframework.referenceassemblies.net48 /tmp/res/netfx 2>/dev/null || true
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
           git checkout --orphan build
           git rm -rf . >/dev/null
-          cp /tmp/res/* .
+          cp -r /tmp/res/* .
+          rm -rf obj out
           git add -A
           git commit -m "build ${GITHUB_SHA}"
           git push -f origin build
