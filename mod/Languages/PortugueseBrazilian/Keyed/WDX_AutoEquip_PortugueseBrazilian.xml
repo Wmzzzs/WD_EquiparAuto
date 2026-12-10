@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WDX_AutoEquip_ToggleLabel>Equipar automaticamente</WDX_AutoEquip_ToggleLabel>
+  <WDX_AutoEquip_ToggleDesc>Enquanto ligado, os peões pegam a melhor arma e a melhor armadura do arsenal deste posto, uma vez por dia. O que sai deles volta pro arsenal.</WDX_AutoEquip_ToggleDesc>
+  <WDX_AutoEquip_NowLabel>Equipar agora</WDX_AutoEquip_NowLabel>
+  <WDX_AutoEquip_NowDesc>Faz uma rodada de equipamento automático neste posto agora.</WDX_AutoEquip_NowDesc>
+  <WDX_AutoEquip_MsgDone>{0}: {1} item(ns) equipado(s) do arsenal.</WDX_AutoEquip_MsgDone>
+  <WDX_AutoEquip_MsgNothing>Nada no arsenal é melhor do que os peões já estão usando.</WDX_AutoEquip_MsgNothing>
+</LanguageData>

@@ -1,0 +1,36 @@
+name: build
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - name: Build
+        run: dotnet build WDX_AutoEquip.csproj -c Release -o out 2>&1 | tee build.log; exit ${PIPESTATUS[0]}
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: WDX_AutoEquip-dll
+          path: out/WDX_AutoEquip.dll
+      - name: Publish result to the "build" branch
+        if: always()
+        run: |
+          mkdir -p /tmp/res
+          cp build.log /tmp/res/ 2>/dev/null || true
+          cp out/WDX_AutoEquip.dll /tmp/res/ 2>/dev/null || true
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout --orphan build
+          git rm -rf . >/dev/null
+          cp /tmp/res/* .
+          git add -A
+          git commit -m "build ${GITHUB_SHA}"
+          git push -f origin build

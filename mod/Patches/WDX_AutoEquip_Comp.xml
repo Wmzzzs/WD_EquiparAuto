@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Adds the auto-equip component to every World Domination outpost, including add-on ones. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/WorldObjectDef[defName="TSA_WD_Outpost"]/comps</xpath>
+    <value>
+      <li Class="WDX_AutoEquip.CompProperties_WDX_AutoEquip" />
+    </value>
+  </Operation>
+</Patch>

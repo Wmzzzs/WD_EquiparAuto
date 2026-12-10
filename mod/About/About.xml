@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>WD - Equipar Automaticamente</name>
+  <author>gosive</author>
+  <packageId>gosive.wdequiparauto</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <description>Os peoes de cada posto avancado do World Domination 2.0 se equipam sozinhos com o que esta no arsenal do posto: a melhor arma e a melhor armadura de cada parte do corpo. O que sai de um peao volta pro arsenal, nada se perde.
+
+Liga e desliga em cada posto separadamente, pelo botao na barra de comandos do posto. Tem tambem um botao de "equipar agora". Quando ligado, roda sozinho uma vez por dia no jogo.
+
+Nao altera nenhum arquivo do World Domination.</description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>TSA.WorldDominationExperimental</packageId>
+      <displayName>World Domination 2.0</displayName>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>TSA.WorldDominationExperimental</li>
+  </loadAfter>
+</ModMetaData>

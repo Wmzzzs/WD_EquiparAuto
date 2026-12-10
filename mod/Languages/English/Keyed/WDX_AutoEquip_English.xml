@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WDX_AutoEquip_ToggleLabel>Auto-equip</WDX_AutoEquip_ToggleLabel>
+  <WDX_AutoEquip_ToggleDesc>While on, occupants equip the best weapon and armour in this outpost's Armory once a day. Replaced gear goes back into the Armory.</WDX_AutoEquip_ToggleDesc>
+  <WDX_AutoEquip_NowLabel>Equip now</WDX_AutoEquip_NowLabel>
+  <WDX_AutoEquip_NowDesc>Run one auto-equip pass on this outpost right now.</WDX_AutoEquip_NowDesc>
+  <WDX_AutoEquip_MsgDone>{0}: {1} item(s) equipped from the Armory.</WDX_AutoEquip_MsgDone>
+  <WDX_AutoEquip_MsgNothing>Nothing in the Armory beats what the occupants already carry.</WDX_AutoEquip_MsgNothing>
+</LanguageData>

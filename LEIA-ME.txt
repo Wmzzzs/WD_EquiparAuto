@@ -1,0 +1,43 @@
+WD - EQUIPAR AUTOMATICAMENTE - projeto para compilar
+=====================================================
+
+O QUE FALTA
+Falta so gerar o arquivo WDX_AutoEquip.dll. O codigo ja esta pronto.
+
+O QUE TEM AQUI
+  src/                     o codigo C#
+  refs/                    a DLL do World Domination (ja incluida)
+  WDX_AutoEquip.csproj     o projeto
+  .github/workflows/       para compilar de graca no GitHub
+  mod/                     a pasta do mod, so falta a DLL dentro
+
+CAMINHO 1 - COMPILAR NO SEU PC
+  1. Instale o .NET SDK 8 (dotnet.microsoft.com/download)
+  2. Abra o terminal nesta pasta
+  3. Rode:  dotnet build WDX_AutoEquip.csproj -c Release -o out
+  4. Copie out/WDX_AutoEquip.dll para  mod/Assemblies/
+  5. Copie a pasta mod/ para a pasta Mods do RimWorld, com o nome
+     WD_EquiparAuto
+
+CAMINHO 2 - COMPILAR DE GRACA NO GITHUB
+  1. Crie um repositorio novo no github.com
+  2. Suba esta pasta inteira
+  3. Va na aba Actions, espere o build terminar
+  4. Baixe o artefato WDX_AutoEquip-dll
+  5. Siga os passos 4 e 5 acima
+
+CAMINHO 3 - ME MANDAR DE VOLTA
+  Abra uma sessao NOVA do Claude, anexe este zip e peca pra compilar.
+  Sessao nova ja nasce com o acesso ao NuGet liberado.
+
+ORDEM DOS MODS NO JOGO
+  Harmony  ->  World Domination 2.0  ->  WD - Postos Extras  ->
+  WD - Equipar Automaticamente
+
+COMO USAR NO JOGO
+  Clique num posto avancado. Na barra de comandos aparecem dois botoes:
+   - "Equipar automaticamente": liga e desliga naquele posto. Ligado,
+     roda sozinho uma vez por dia no jogo.
+   - "Equipar agora": faz uma rodada na hora.
+  Os peoes pegam a melhor arma e a melhor armadura que estiver no
+  arsenal daquele posto. O que sai deles volta pro arsenal.
